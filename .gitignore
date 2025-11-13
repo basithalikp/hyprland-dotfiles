@@ -1,0 +1,41 @@
+obsidian
+anythingllm-desktop
+Code
+GeoGebra
+turbowarp-desktop
+
+# === CONFIG-SPECIFIC ===
+# Secrets / credentials
+**/*pass*
+**/*password*
+**/*token*
+**/*.key
+**/*.pem
+**/*.crt
+**/*.cer
+
+# Caches & temporary files
+**/*cache*/
+**/*Cache*/
+**/*tmp*/
+**/*.tmp
+**/*.log
+
+# Application-specific
+# Example: Firefox/Chrome profiles (huge)
+**/Firefox/
+**/Chrome/
+**/Chromium/
+**/google-chrome/
+**/BraveSoftware/
+
+# Example: VSCode extensions & settings that contain absolute paths
+**/User/History/
+**/User/workspaceStorage/
+
+# Example: JetBrains IDEs
+**/.idea/
+**/*Iml
+
+# Example: Node.js / npm
+**/node_modules/
